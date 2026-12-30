@@ -1,0 +1,1131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Home Studio — A Space That Feels Like Home. Bespoke Interior Design, Space Planning, Home Styling, Custom Furniture, Décor & Accessories, and Design Consultation.">
+  <title>Home Studio — Luxury Interior Design &amp; Bespoke Living Spaces</title>
+  <link rel="icon" type="image/png" href="assets/images/logo/home-studio.png">
+
+  <!-- Luxury Editorial Typography (Prata · Cormorant Garamond · Archivo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Prata&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Subtle Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <img src="assets/images/logo/home-studio.png" alt="Home Studio" class="preloader__logo">
+    <div class="preloader__bar"></div>
+  </div>
+
+  <!-- ======================================================================
+       HEADER & UTILITY TOPBAR
+       ====================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="topbar">
+      <div class="container topbar__inner">
+        <div class="topbar__left">
+          <span class="topbar__item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            Mon – Sat · 10:00 AM – 7:00 PM
+          </span>
+          <span class="topbar__item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16v16H4z"/><path d="m4 7 8 6 8-6"/></svg>
+            studio@homestudio.design
+          </span>
+        </div>
+        <div class="topbar__right">
+          <span class="topbar__tagline">Thoughtfully Made · Beautifully Lived</span>
+          <div class="topbar__socials" aria-label="Social Media">
+            <a href="#contact" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+            </a>
+            <a href="#contact" aria-label="Pinterest">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M10 17l1.5-6M9.5 11.5c0-2 1.4-3.5 3.2-3.5 1.7 0 2.8 1.2 2.8 2.8 0 1.8-1.1 3.2-2.5 3.2-.8 0-1.4-.4-1.6-1"/></svg>
+            </a>
+            <a href="#contact" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 11v5M8 8v.01M12 16v-5M12 13a2 2 0 0 1 4 0v3"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="navbar" aria-label="Primary Navigation">
+      <div class="container navbar__inner">
+        <a href="#home" class="brand-logo" aria-label="Home Studio">
+          <img src="assets/images/logo/home-studio.png" alt="Home Studio Logo">
+        </a>
+
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link is-active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About Us</a></li>
+          <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
+          <li><a href="#philosophy" class="nav-link" data-section="philosophy">Philosophy</a></li>
+          <li><a href="#work" class="nav-link" data-section="work">Our Work</a></li>
+          <li><a href="#approach" class="nav-link" data-section="approach">Approach</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a href="#contact" class="btn btn--gold btn--sm">
+            Get in Touch
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <button class="icon-btn" type="button" data-open-drawer aria-label="Open Studio Menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16M4 12h12M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Off-Canvas Studio Drawer -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="studio-drawer" id="studioDrawer" aria-hidden="true" aria-label="Studio Menu">
+    <div>
+      <div class="drawer-head">
+        <img src="assets/images/logo/home-studio.png" alt="Home Studio">
+        <button class="drawer-close" type="button" data-close-drawer aria-label="Close Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <nav class="drawer-nav" aria-label="Mobile Navigation">
+        <a href="#home">Home <span>01</span></a>
+        <a href="#about">About Us <span>02</span></a>
+        <a href="#services">Our Services <span>03</span></a>
+        <a href="#philosophy">Philosophy <span>04</span></a>
+        <a href="#work">Project Showcase <span>05</span></a>
+        <a href="#approach">Our Approach <span>06</span></a>
+        <a href="#why-us">Why Choose Us <span>07</span></a>
+        <a href="#contact">Contact <span>08</span></a>
+      </nav>
+
+      <div class="drawer-body">
+        <h4>More Than Just A Space.</h4>
+        <p>
+          We believe every space has a story. Through thoughtful design and creative vision, we bring spaces to life with character, comfort and style.
+        </p>
+
+        <div class="drawer-info">
+          <div class="drawer-info__row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-6-5.2-6-10a6 6 0 1 1 12 0c0 4.8-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>
+            <div>
+              <strong>Design Atelier</strong>
+              Private consultations by appointment
+            </div>
+          </div>
+          <div class="drawer-info__row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16v16H4z"/><path d="m4 7 8 6 8-6"/></svg>
+            <div>
+              <strong>Direct Desk</strong>
+              studio@homestudio.design
+            </div>
+          </div>
+          <div class="drawer-info__row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <div>
+              <strong>Studio Hours</strong>
+              Monday – Saturday · 10:00 AM – 7:00 PM
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="drawer-foot">
+      <p class="drawer-foot__quote">"Your Vision, Our Creative Touch."</p>
+      <a href="#contact" class="btn btn--gold" style="width: 100%;" data-close-drawer>
+        Start a Conversation
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </aside>
+
+  <!-- ======================================================================
+       01. HERO EDITORIAL SLIDER
+       ====================================================================== -->
+  <section class="hero" id="home" aria-label="Featured Showcase">
+    <div class="hero-slides">
+      <div class="hero-slide is-active">
+        <div class="hero-slide__bg" style="background-image: url('assets/images/hero/hero-living.jpg');"></div>
+        <div class="hero-slide__scrim"></div>
+      </div>
+      <div class="hero-slide">
+        <div class="hero-slide__bg" style="background-image: url('assets/images/hero/hero-dining.jpg');"></div>
+        <div class="hero-slide__scrim"></div>
+      </div>
+      <div class="hero-slide">
+        <div class="hero-slide__bg" style="background-image: url('assets/images/hero/hero-suite.jpg');"></div>
+        <div class="hero-slide__scrim"></div>
+      </div>
+    </div>
+
+    <div class="hero__grid-lines" aria-hidden="true"></div>
+
+    <div class="hero__content-wrap">
+      <div class="container">
+        <!-- Slide 1 Copy (Primary PDF 3 Hero) -->
+        <div class="hero-slide-copy is-active">
+          <div class="eyebrow">Home Studio · Luxury Interiors</div>
+          <h1 class="hero__title">
+            A Space That Feels
+            <span>Like Home.</span>
+          </h1>
+          <p class="hero__lead">
+            Designed with purpose. Created with passion. Made for living. Where thoughtful details meet timeless architectural beauty.
+          </p>
+          <div class="hero__ctas">
+            <a href="#about" class="btn btn--gold">
+              Explore More
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#work" class="btn btn--outline">
+              View Our Work
+            </a>
+          </div>
+        </div>
+
+        <!-- Slide 2 Copy (PDF 2 Option 6) -->
+        <div class="hero-slide-copy">
+          <div class="eyebrow">Bespoke Craft · Modern Living</div>
+          <h1 class="hero__title">
+            The Art of Living
+            <span>Beautifully.</span>
+          </h1>
+          <p class="hero__lead">
+            Where thoughtful details meet timeless design—rethinking spaces through creativity, comfort, and purposeful craftsmanship.
+          </p>
+          <div class="hero__ctas">
+            <a href="#services" class="btn btn--gold">
+              Explore Services
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#contact" class="btn btn--outline">
+              Start a Conversation
+            </a>
+          </div>
+        </div>
+
+        <!-- Slide 3 Copy (PDF 1 Option 1 & 8) -->
+        <div class="hero-slide-copy">
+          <div class="eyebrow">Space · Style · Substance</div>
+          <h1 class="hero__title">
+            Spaces That Speak
+            <span>Your Language.</span>
+          </h1>
+          <p class="hero__lead">
+            Designed around your taste. Created around your life. Turning possibilities into places you'll love coming home to.
+          </p>
+          <div class="hero__ctas">
+            <a href="#philosophy" class="btn btn--gold">
+              Our Philosophy
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#contact" class="btn btn--outline">
+              Get in Touch
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__side-rail" aria-hidden="true">
+      <span class="hero__side-label">Scroll to Discover</span>
+    </div>
+
+    <div class="hero__controls">
+      <div class="container hero__controls-inner">
+        <div class="hero-dots" role="tablist" aria-label="Hero Slides">
+          <button class="hero-dot is-active" type="button" role="tab" aria-label="Slide 1">
+            01 <span class="hero-dot__line"></span>
+          </button>
+          <button class="hero-dot" type="button" role="tab" aria-label="Slide 2">
+            02 <span class="hero-dot__line"></span>
+          </button>
+          <button class="hero-dot" type="button" role="tab" aria-label="Slide 3">
+            03 <span class="hero-dot__line"></span>
+          </button>
+        </div>
+
+        <div class="hero-arrows">
+          <button class="hero-arrow" id="heroPrev" type="button" aria-label="Previous Slide">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          </button>
+          <button class="hero-arrow" id="heroNext" type="button" aria-label="Next Slide">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SIGNATURE OVERLAPPING 4-PILLAR APPROACH RIBBON
+       ====================================================================== -->
+  <div class="pillars-band">
+    <div class="container">
+      <div class="pillars-grid reveal">
+        <article class="pillar-card">
+          <div class="pillar-card__top">
+            <div class="pillar-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg>
+            </div>
+            <span class="pillar-card__num">01</span>
+          </div>
+          <h3 class="pillar-card__title">Understand</h3>
+          <p class="pillar-card__desc">Getting to know your vision, lifestyle, and what makes a space feel truly yours.</p>
+        </article>
+
+        <article class="pillar-card">
+          <div class="pillar-card__top">
+            <div class="pillar-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4L12 2z"/></svg>
+            </div>
+            <span class="pillar-card__num">02</span>
+          </div>
+          <h3 class="pillar-card__title">Imagine</h3>
+          <p class="pillar-card__desc">Exploring creative ideas, architectural flow, and refined material possibilities.</p>
+        </article>
+
+        <article class="pillar-card">
+          <div class="pillar-card__top">
+            <div class="pillar-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg>
+            </div>
+            <span class="pillar-card__num">03</span>
+          </div>
+          <h3 class="pillar-card__title">Design</h3>
+          <p class="pillar-card__desc">Bringing creativity and purpose together with balanced proportion and detail.</p>
+        </article>
+
+        <article class="pillar-card">
+          <div class="pillar-card__top">
+            <div class="pillar-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3L4 8v8l8 5 8-5V8l-8-5z"/><path d="M12 12l8-4M12 12v9M12 12L4 8"/></svg>
+            </div>
+            <span class="pillar-card__num">04</span>
+          </div>
+          <h3 class="pillar-card__title">Create</h3>
+          <p class="pillar-card__desc">Turning considered plans into meaningful, timeless spaces built for living.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       02. ABOUT US — EDITORIAL SPLIT
+       ====================================================================== -->
+  <section class="section section--charcoal" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual reveal">
+          <div class="about-visual__main">
+            <img src="assets/images/about/about-main.jpg" alt="Architectural archway and luxury interior salon by Home Studio" loading="lazy">
+          </div>
+          <div class="about-visual__inset">
+            <img src="assets/images/about/about-detail.jpg" alt="Curated natural stone, smoked walnut, linen and brass interior palette" loading="lazy">
+          </div>
+          <div class="about-badge">
+            <span class="about-badge__label">Bespoke Atelier</span>
+            <strong class="about-badge__title">Spaces Worth<br>Coming Home To</strong>
+          </div>
+        </div>
+
+        <div class="about-copy reveal reveal-delay-1">
+          <div class="eyebrow">02 · About Us</div>
+          <h2 class="section-title">
+            More Than Just<br><em>A Space.</em>
+          </h2>
+          <p class="about-copy__lead">
+            We believe every space has a story. Through thoughtful design and creative vision, we bring spaces to life with character, comfort and style.
+          </p>
+          <p class="about-copy__text">
+            A space is more than four walls. It's a feeling, a memory and a reflection of you. We see potential where others see empty rooms—bringing together individuality, warmth, and architectural precision through considered design.
+          </p>
+          <p class="about-copy__text">
+            Rooted in creativity and guided by purpose, we approach every project with a fresh perspective and a clear vision to create interiors that are timeless, functional and deeply personal.
+          </p>
+
+          <div class="about-metrics">
+            <div>
+              <span class="metric-item__val">100%</span>
+              <span class="metric-item__lbl">Tailored Concepts</span>
+            </div>
+            <div>
+              <span class="metric-item__val">06</span>
+              <span class="metric-item__lbl">Design Disciplines</span>
+            </div>
+            <div>
+              <span class="metric-item__val">4-Step</span>
+              <span class="metric-item__lbl">Intentional Craft</span>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <a href="#services" class="btn btn--gold">
+              Discover Our Services
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#approach" class="btn btn--ghost">Our Design Approach →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       03. OUR SERVICES — 6-CARD DARK LUXURY SHOWROOM
+       ====================================================================== -->
+  <section class="section section--deep" id="services">
+    <div class="container">
+      <div class="section-header section-header--center reveal">
+        <div class="eyebrow eyebrow--centered">03 · Our Services</div>
+        <h2 class="section-title">Everything Your <em>Space Needs.</em></h2>
+        <p class="section-subtitle">
+          Designed Around You. Bringing beauty, substance, and effortless functionality into every corner of your home.
+        </p>
+        <div class="gold-ornament" aria-hidden="true"><span></span><i></i><span></span></div>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service 01 -->
+        <article class="service-card reveal">
+          <div class="service-card__media">
+            <span class="service-card__index">01</span>
+            <img src="assets/images/services/service-interior-design.jpg" alt="Interior Design — Home Studio" loading="lazy">
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Interior Design</h3>
+            <p class="service-card__desc">
+              Spaces thoughtfully designed around your lifestyle—uniting architecture, warmth, lighting, and enduring elegance.
+            </p>
+            <button type="button" class="btn btn--ghost service-card__cta" data-service-key="interior-design">
+              Explore Discipline →
+            </button>
+          </div>
+        </article>
+
+        <!-- Service 02 -->
+        <article class="service-card reveal reveal-delay-1">
+          <div class="service-card__media">
+            <span class="service-card__index">02</span>
+            <img src="assets/images/services/service-space-planning.jpg" alt="Space Planning — Home Studio" loading="lazy">
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Space Planning</h3>
+            <p class="service-card__desc">
+              Making every corner count through intelligent spatial flow, balanced proportions, and seamless architectural harmony.
+            </p>
+            <button type="button" class="btn btn--ghost service-card__cta" data-service-key="space-planning">
+              Explore Discipline →
+            </button>
+          </div>
+        </article>
+
+        <!-- Service 03 -->
+        <article class="service-card reveal reveal-delay-2">
+          <div class="service-card__media">
+            <span class="service-card__index">03</span>
+            <img src="assets/images/services/service-home-styling.jpg" alt="Home Styling — Home Studio" loading="lazy">
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Home Styling</h3>
+            <p class="service-card__desc">
+              The little details that make a big difference—curated textures, atmospheric lighting, and artful compositions.
+            </p>
+            <button type="button" class="btn btn--ghost service-card__cta" data-service-key="home-styling">
+              Explore Discipline →
+            </button>
+          </div>
+        </article>
+
+        <!-- Service 04 -->
+        <article class="service-card reveal">
+          <div class="service-card__media">
+            <span class="service-card__index">04</span>
+            <img src="assets/images/services/service-custom-furniture.jpg" alt="Custom Furniture — Home Studio" loading="lazy">
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Custom Furniture</h3>
+            <p class="service-card__desc">
+              Pieces made to complement your space—handcrafted silhouettes in fine timber, natural stone, and brushed brass.
+            </p>
+            <button type="button" class="btn btn--ghost service-card__cta" data-service-key="custom-furniture">
+              Explore Discipline →
+            </button>
+          </div>
+        </article>
+
+        <!-- Service 05 -->
+        <article class="service-card reveal reveal-delay-1">
+          <div class="service-card__media">
+            <span class="service-card__index">05</span>
+            <img src="assets/images/services/service-decor-accessories.jpg" alt="Décor & Accessories — Home Studio" loading="lazy">
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Décor &amp; Accessories</h3>
+            <p class="service-card__desc">
+              Adding character through carefully chosen details—sculptural vessels, luminous accents, and tactile heirloom objects.
+            </p>
+            <button type="button" class="btn btn--ghost service-card__cta" data-service-key="decor-accessories">
+              Explore Discipline →
+            </button>
+          </div>
+        </article>
+
+        <!-- Service 06 -->
+        <article class="service-card reveal reveal-delay-2">
+          <div class="service-card__media">
+            <span class="service-card__index">06</span>
+            <img src="assets/images/services/service-design-consultation.jpg" alt="Design Consultation — Home Studio" loading="lazy">
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Design Consultation</h3>
+            <p class="service-card__desc">
+              Expert ideas to bring your vision together with confident creative direction, material pairing, and spatial clarity.
+            </p>
+            <button type="button" class="btn btn--ghost service-card__cta" data-service-key="design-consultation">
+              Explore Discipline →
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       04. OUR PHILOSOPHY — FULL-BLEED ATMOSPHERIC PARALLAX BAND
+       ====================================================================== -->
+  <section class="philosophy-band" id="philosophy" style="background-image: url('assets/images/sections/philosophy-bg.jpg');">
+    <div class="container">
+      <div class="philosophy-frame reveal">
+        <div class="eyebrow eyebrow--centered">04 · Our Philosophy</div>
+        <h2 class="section-title">Beauty in Every Detail.</h2>
+        <p class="philosophy-frame__accent">Less Ordinary. More Personal.</p>
+        <p class="philosophy-frame__quote">
+          We believe design doesn't need to be complicated to be beautiful. It's about balance, purpose and the little things that make a space feel complete. Every element, every corner and every choice comes together to create something uniquely yours.
+        </p>
+
+        <div class="philosophy-pillars">
+          <span>Balance</span>
+          <span>Purpose</span>
+          <span>Character</span>
+          <span>Timeless Form</span>
+        </div>
+
+        <a href="#work" class="btn btn--gold">
+          View Our Work
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       05. PROJECT SHOWCASE / OUR WORK — FILTERABLE GALLERY
+       ====================================================================== -->
+  <section class="section section--charcoal" id="work">
+    <div class="container">
+      <div class="section-header section-header--split reveal">
+        <div>
+          <div class="eyebrow">05 · Project Showcase</div>
+          <h2 class="section-title">Spaces We've <em>Brought to Life.</em></h2>
+          <p class="section-subtitle">
+            A Different Perspective on Every Space. Every project is a new canvas—explore the spaces, creative details and timeless inspirations that define our work.
+          </p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Filter Portfolio Spaces">
+          <button type="button" class="filter-tab is-active" data-filter="all">All Spaces</button>
+          <button type="button" class="filter-tab" data-filter="living">Living &amp; Lounges</button>
+          <button type="button" class="filter-tab" data-filter="suites">Dining &amp; Suites</button>
+          <button type="button" class="filter-tab" data-filter="architecture">Architecture &amp; Styling</button>
+        </div>
+      </div>
+
+      <div class="portfolio-grid">
+        <!-- Project 1 -->
+        <article class="project-card reveal" data-category="living" data-project-index="0" tabindex="0">
+          <img src="assets/images/portfolio/project-penthouse.jpg" alt="The Obsidian Living Residence by Home Studio" loading="lazy">
+          <div class="project-card__frame" aria-hidden="true"></div>
+          <span class="project-card__zoom" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+          </span>
+          <div class="project-card__overlay">
+            <span class="project-card__cat">Living &amp; Lounges</span>
+            <h3 class="project-card__title">The Obsidian Living Residence</h3>
+            <div class="project-card__meta">
+              <span>Full Interior Design</span>
+              <span>Inspect →</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card reveal reveal-delay-1" data-category="suites" data-project-index="1" tabindex="0">
+          <img src="assets/images/portfolio/project-dining-atelier.jpg" alt="Nero Marquina Dining Atelier by Home Studio" loading="lazy">
+          <div class="project-card__frame" aria-hidden="true"></div>
+          <span class="project-card__zoom" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+          </span>
+          <div class="project-card__overlay">
+            <span class="project-card__cat">Dining &amp; Suites</span>
+            <h3 class="project-card__title">Nero Marquina Dining Atelier</h3>
+            <div class="project-card__meta">
+              <span>Dining &amp; Lighting Design</span>
+              <span>Inspect →</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card reveal reveal-delay-2" data-category="suites" data-project-index="2" tabindex="0">
+          <img src="assets/images/portfolio/project-master-suite.jpg" alt="The Aurelia Master Sanctuary bedroom by Home Studio" loading="lazy">
+          <div class="project-card__frame" aria-hidden="true"></div>
+          <span class="project-card__zoom" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+          </span>
+          <div class="project-card__overlay">
+            <span class="project-card__cat">Dining &amp; Suites</span>
+            <h3 class="project-card__title">The Aurelia Master Sanctuary</h3>
+            <div class="project-card__meta">
+              <span>Bespoke Architecture</span>
+              <span>Inspect →</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card reveal" data-category="living" data-project-index="3" tabindex="0">
+          <img src="assets/images/portfolio/project-hearth-salon.jpg" alt="The Coffered Hearth Salon by Home Studio" loading="lazy">
+          <div class="project-card__frame" aria-hidden="true"></div>
+          <span class="project-card__zoom" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+          </span>
+          <div class="project-card__overlay">
+            <span class="project-card__cat">Living &amp; Lounges</span>
+            <h3 class="project-card__title">The Coffered Hearth Salon</h3>
+            <div class="project-card__meta">
+              <span>Interior Architecture</span>
+              <span>Inspect →</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="project-card reveal reveal-delay-1" data-category="architecture" data-project-index="4" tabindex="0">
+          <img src="assets/images/portfolio/project-gallery-stair.jpg" alt="The Archway Gallery and Staircase by Home Studio" loading="lazy">
+          <div class="project-card__frame" aria-hidden="true"></div>
+          <span class="project-card__zoom" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+          </span>
+          <div class="project-card__overlay">
+            <span class="project-card__cat">Architecture &amp; Styling</span>
+            <h3 class="project-card__title">The Archway Gallery &amp; Stair</h3>
+            <div class="project-card__meta">
+              <span>Space Planning</span>
+              <span>Inspect →</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 6 -->
+        <article class="project-card reveal reveal-delay-2" data-category="architecture" data-project-index="5" tabindex="0">
+          <img src="assets/images/portfolio/project-archway-retreat.jpg" alt="Candlelit Archway Retreat salon by Home Studio" loading="lazy">
+          <div class="project-card__frame" aria-hidden="true"></div>
+          <span class="project-card__zoom" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+          </span>
+          <div class="project-card__overlay">
+            <span class="project-card__cat">Architecture &amp; Styling</span>
+            <h3 class="project-card__title">Candlelit Archway Retreat</h3>
+            <div class="project-card__meta">
+              <span>Home Styling &amp; Atmosphere</span>
+              <span>Inspect →</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       06. OUR APPROACH — 4-STEP ARCHITECTURAL PROCESS
+       ====================================================================== -->
+  <section class="section section--obsidian" id="approach">
+    <div class="container">
+      <div class="section-header section-header--center reveal">
+        <div class="eyebrow eyebrow--centered">06 · Our Approach</div>
+        <h2 class="section-title">Designed with <em>Intention.</em></h2>
+        <p class="section-subtitle">
+          Every project starts with understanding how you live, what you love and what makes a space unmistakably yours.
+        </p>
+        <div class="gold-ornament" aria-hidden="true"><span></span><i></i><span></span></div>
+      </div>
+
+      <div class="process-timeline">
+        <article class="process-step reveal">
+          <div class="process-step__badge">01</div>
+          <h3 class="process-step__title">Understand</h3>
+          <p class="process-step__lead">Getting to know your vision.</p>
+          <p class="process-step__text">
+            We listen deeply to your rhythms, aspirations, and architectural context—mapping how every room should feel from morning light to evening quiet.
+          </p>
+        </article>
+
+        <article class="process-step reveal reveal-delay-1">
+          <div class="process-step__badge">02</div>
+          <h3 class="process-step__title">Imagine</h3>
+          <p class="process-step__lead">Exploring ideas and possibilities.</p>
+          <p class="process-step__text">
+            We compose tactile mood studies, spatial concepts, and bespoke stone, wood, textile, and lighting palettes that unlock fresh perspectives.
+          </p>
+        </article>
+
+        <article class="process-step reveal reveal-delay-2">
+          <div class="process-step__badge">03</div>
+          <h3 class="process-step__title">Design</h3>
+          <p class="process-step__lead">Bringing creativity and purpose together.</p>
+          <p class="process-step__text">
+            Every proportion, custom furniture drawing, and architectural detail is refined into a cohesive master plan where aesthetics and utility align.
+          </p>
+        </article>
+
+        <article class="process-step reveal reveal-delay-3">
+          <div class="process-step__badge">04</div>
+          <h3 class="process-step__title">Create</h3>
+          <p class="process-step__lead">Turning plans into meaningful spaces.</p>
+          <p class="process-step__text">
+            With discerning craftspeople and meticulous styling, we transform blueprints into lived-in sanctuaries designed to stand the test of time.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       07. WHY CHOOSE US — EDITORIAL SPLIT
+       ====================================================================== -->
+  <section class="section section--charcoal" id="why-us">
+    <div class="container">
+      <div class="why-grid">
+        <div class="reveal">
+          <div class="eyebrow">07 · Why Choose Us</div>
+          <h2 class="section-title">The Difference Is in <em>the Details.</em></h2>
+          <p class="section-subtitle">
+            Good Design. Better Living. No two people are alike—and no two spaces should be either.
+          </p>
+
+          <div class="why-list">
+            <div class="why-item">
+              <span class="why-item__num">01</span>
+              <div>
+                <h3 class="why-item__title">Designed Around You</h3>
+                <p class="why-item__desc">Personalised designs shaped around your individuality, rituals, and the way you love to live.</p>
+              </div>
+            </div>
+
+            <div class="why-item">
+              <span class="why-item__num">02</span>
+              <div>
+                <h3 class="why-item__title">Creativity with Purpose</h3>
+                <p class="why-item__desc">Thoughtful creativity that turns empty walls into balanced, expressive environments that feel like home.</p>
+              </div>
+            </div>
+
+            <div class="why-item">
+              <span class="why-item__num">03</span>
+              <div>
+                <h3 class="why-item__title">Every Detail Considered</h3>
+                <p class="why-item__desc">Unwavering attention to detail across joinery, lighting temperature, texture transitions, and finishes.</p>
+              </div>
+            </div>
+
+            <div class="why-item">
+              <span class="why-item__num">04</span>
+              <div>
+                <h3 class="why-item__title">Functionality Meets Beauty</h3>
+                <p class="why-item__desc">Function meets style seamlessly so every corner looks effortless while elevating everyday moments.</p>
+              </div>
+            </div>
+
+            <div class="why-item">
+              <span class="why-item__num">05</span>
+              <div>
+                <h3 class="why-item__title">Ideas Made Personal</h3>
+                <p class="why-item__desc">Timeless aesthetics that resist fleeting trends and remain deeply, naturally yours for years to come.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="why-visual reveal reveal-delay-1">
+          <div class="why-visual__frame">
+            <img src="assets/images/sections/why-us-detail.jpg" alt="Precision fluted smoked walnut and brushed brass architectural craft" loading="lazy">
+          </div>
+          <div class="why-visual__card">
+            <span class="why-visual__card-kicker">The Space Between Ideas</span>
+            <p>"Space. Style. Substance. A thoughtful approach to modern living where every detail finds its place."</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       08. TESTIMONIALS — CLIENT VOICES
+       ====================================================================== -->
+  <section class="section section--deep" id="testimonials">
+    <div class="container">
+      <div class="section-header section-header--center reveal">
+        <div class="eyebrow eyebrow--centered">08 · Testimonials</div>
+        <h2 class="section-title">Kind Words. <em>Real Experiences.</em></h2>
+        <p class="section-subtitle">
+          Every space tells a story. Here's what our clients have to say about being part of ours.
+        </p>
+        <div class="gold-ornament" aria-hidden="true"><span></span><i></i><span></span></div>
+      </div>
+
+      <div class="testimonials-grid">
+        <article class="testimonial-card reveal">
+          <div>
+            <div class="testimonial-card__quote-mark">“</div>
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+            </div>
+            <p class="testimonial-card__text">
+              Home Studio transformed our residence into a sanctuary that feels effortlessly ours. Every lighting cue, material pairing, and custom furniture piece carries a calm sophistication we notice every single day.
+            </p>
+          </div>
+          <div class="testimonial-card__author">
+            <div>
+              <div class="testimonial-card__name">Ananya &amp; Vikram R.</div>
+              <div class="testimonial-card__role">Full Residence Interior Design</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal reveal-delay-1">
+          <div>
+            <div class="testimonial-card__quote-mark">“</div>
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+            </div>
+            <p class="testimonial-card__text">
+              What impressed us most was how deeply they listened before sketching a single line. Their space planning unlocked flow we never imagined possible, and the final styling brought pure warmth to every corner.
+            </p>
+          </div>
+          <div class="testimonial-card__author">
+            <div>
+              <div class="testimonial-card__name">Meera Krishnan</div>
+              <div class="testimonial-card__role">Space Planning &amp; Home Styling</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal reveal-delay-2">
+          <div>
+            <div class="testimonial-card__quote-mark">“</div>
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+            </div>
+            <p class="testimonial-card__text">
+              The bespoke walnut sideboard and curated décor they created for our dining lounge are conversation pieces on their own. Truly timeless taste paired with thoughtful execution from start to finish.
+            </p>
+          </div>
+          <div class="testimonial-card__author">
+            <div>
+              <div class="testimonial-card__name">Siddharth Menon</div>
+              <div class="testimonial-card__role">Custom Furniture &amp; Décor</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       09. CONTACT / PRIVATE CONSULTATION
+       ====================================================================== -->
+  <section class="section section--charcoal" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div>
+            <div class="eyebrow">09 · Contact</div>
+            <h2 class="section-title">
+              Have a Space in Mind?<br><em>Let's Create Something Beautiful.</em>
+            </h2>
+            <p class="section-subtitle">
+              Let's talk ideas, explore possibilities and create something worth coming home to. Have an idea? Let's bring it to life.
+            </p>
+          </div>
+
+          <div class="contact-cards">
+            <div class="contact-tile">
+              <div class="contact-tile__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16v16H4z"/><path d="m4 7 8 6 8-6"/></svg>
+              </div>
+              <div>
+                <span class="contact-tile__label">Private Inquiries</span>
+                <div class="contact-tile__value">studio@homestudio.design</div>
+                <p class="contact-tile__note">Response within one business day for new projects.</p>
+              </div>
+            </div>
+
+            <div class="contact-tile">
+              <div class="contact-tile__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <span class="contact-tile__label">Consultation Desk</span>
+                <div class="contact-tile__value">Private Studio &amp; Site Walkthroughs</div>
+                <p class="contact-tile__note">Mon – Sat · 10:00 AM – 7:00 PM · By Appointment</p>
+              </div>
+            </div>
+
+            <div class="contact-tile">
+              <div class="contact-tile__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4L12 2z"/></svg>
+              </div>
+              <div>
+                <span class="contact-tile__label">Bespoke Promise</span>
+                <div class="contact-tile__value">Your Vision, Our Creative Touch</div>
+                <p class="contact-tile__note">Every proposal is tailored from the ground up to your space.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-box reveal reveal-delay-1">
+          <h3 class="contact-form-box__title">Start a Conversation</h3>
+          <p class="contact-form-box__sub">Share a few notes about your space and we will arrange a private design consultation.</p>
+
+          <form id="consultationForm">
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="clientName">Your Name</label>
+                <input type="text" id="clientName" name="name" placeholder="Full Name" required>
+              </div>
+
+              <div class="form-field">
+                <label for="clientEmail">Email Address</label>
+                <input type="email" id="clientEmail" name="email" placeholder="you@example.com" required>
+              </div>
+
+              <div class="form-field">
+                <label for="clientPhone">Phone Number</label>
+                <input type="tel" id="clientPhone" name="phone" placeholder="+91 98000 00000">
+              </div>
+
+              <div class="form-field">
+                <label for="serviceSelect">Service of Interest</label>
+                <select id="serviceSelect" name="service">
+                  <option value="Interior Design">Interior Design</option>
+                  <option value="Space Planning">Space Planning</option>
+                  <option value="Home Styling">Home Styling</option>
+                  <option value="Custom Furniture">Custom Furniture</option>
+                  <option value="Décor & Accessories">Décor &amp; Accessories</option>
+                  <option value="Design Consultation">Design Consultation</option>
+                </select>
+              </div>
+
+              <div class="form-field form-field--full">
+                <label for="projectVision">Tell Us About Your Space</label>
+                <textarea id="projectVision" name="vision" placeholder="Share your space type, desired atmosphere, timeline, or ideas you have in mind..." required></textarea>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn--gold">
+                Start a Conversation
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+              <span class="form-note">Private &amp; confidential studio inquiry</span>
+            </div>
+
+            <div class="form-success" id="formSuccess" role="status" aria-live="polite">
+              <strong>Inquiry Received</strong>
+              <p id="formSuccessText"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       10. OPULENT LUXURY FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <!-- Newsletter / Inspiration Band -->
+    <div class="footer-newsletter">
+      <div class="container footer-newsletter__inner">
+        <div>
+          <h3 class="footer-newsletter__title">The Space Between Ideas.</h3>
+          <p class="footer-newsletter__sub">Receive seasonal interior journals, curated palettes, and studio lookbooks.</p>
+        </div>
+        <div>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Enter your email address" aria-label="Email address for newsletter" required>
+            <button type="submit" class="btn btn--gold">Subscribe</button>
+          </form>
+          <p class="newsletter-msg" id="newsletterMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Footer Columns -->
+    <div class="footer-main">
+      <div class="container footer-grid">
+        <div>
+          <img src="assets/images/logo/home-studio.png" alt="Home Studio Logo" class="footer-brand__logo">
+          <p class="footer-brand__tagline">Thoughtfully Made. Beautifully Lived.</p>
+          <p class="footer-brand__desc">
+            Designed to feel different. Making space for better living through timeless interiors, architectural balance, and personal details.
+          </p>
+          <div class="footer-socials" aria-label="Home Studio Social Links">
+            <a href="#contact" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+            </a>
+            <a href="#contact" aria-label="Pinterest">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M10 17l1.5-6M9.5 11.5c0-2 1.4-3.5 3.2-3.5 1.7 0 2.8 1.2 2.8 2.8 0 1.8-1.1 3.2-2.5 3.2-.8 0-1.4-.4-1.6-1"/></svg>
+            </a>
+            <a href="#contact" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 11v5M8 8v.01M12 16v-5M12 13a2 2 0 0 1 4 0v3"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-col__title">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#philosophy">Our Philosophy</a></li>
+            <li><a href="#work">Project Showcase</a></li>
+            <li><a href="#approach">Our Approach</a></li>
+            <li><a href="#why-us">Why Choose Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col__title">Our Services</h4>
+          <ul class="footer-links">
+            <li><a href="#services" data-service-key="interior-design">Interior Design</a></li>
+            <li><a href="#services" data-service-key="space-planning">Space Planning</a></li>
+            <li><a href="#services" data-service-key="home-styling">Home Styling</a></li>
+            <li><a href="#services" data-service-key="custom-furniture">Custom Furniture</a></li>
+            <li><a href="#services" data-service-key="decor-accessories">Décor &amp; Accessories</a></li>
+            <li><a href="#services" data-service-key="design-consultation">Design Consultation</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col__title">Studio Hours</h4>
+          <div class="footer-hours">
+            <p><strong>Monday – Friday</strong> 10:00 AM – 7:00 PM</p>
+            <p><strong>Saturday</strong> 11:00 AM – 6:00 PM (By Appointment)</p>
+            <p><strong>Sunday</strong> Private Site Walkthroughs Only</p>
+            <p style="margin-top: 8px; color: var(--gold-bright);">Creating Spaces. Inspiring Stories.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom">
+      <div class="container footer-bottom__inner">
+        <span>© 2026 Home Studio. All Rights Reserved.</span>
+        <span class="footer-bottom__phrase">Where Design Meets Everyday Life · Your Vision, Our Creative Touch.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       INTERACTIVE SERVICE DETAIL MODAL
+       ====================================================================== -->
+  <div class="modal-backdrop" id="serviceModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="serviceModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-service-modal aria-label="Close Service Details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="modal-split">
+        <div class="modal-media">
+          <img id="serviceModalImg" src="assets/images/services/service-interior-design.jpg" alt="Service preview">
+        </div>
+        <div class="modal-content">
+          <div class="eyebrow" id="serviceModalIndex">01 · SIGNATURE DISCIPLINE</div>
+          <h3 class="modal-content__title" id="serviceModalTitle">Interior Design</h3>
+          <p class="modal-content__desc" id="serviceModalDesc"></p>
+          <ul class="modal-list" id="serviceModalList"></ul>
+          <button type="button" class="btn btn--gold" id="serviceModalInquire">
+            Inquire About This Service
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       INTERACTIVE PORTFOLIO LIGHTBOX MODAL
+       ====================================================================== -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-project-modal aria-label="Close Project Preview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="modal-split">
+        <div class="modal-media">
+          <img id="projectModalImg" src="assets/images/portfolio/project-penthouse.jpg" alt="Project preview">
+        </div>
+        <div class="modal-content">
+          <div class="eyebrow" id="projectModalCat">Living &amp; Lounges</div>
+          <h3 class="modal-content__title" id="projectModalTitle">The Obsidian Penthouse</h3>
+          <p style="font-size: 0.78rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-primary); margin-bottom: 16px;" id="projectModalLoc"></p>
+          <p class="modal-content__desc" id="projectModalDesc"></p>
+          <div class="modal-tags" id="projectModalTags"></div>
+          <button type="button" class="btn btn--gold" id="projectModalInquire">
+            Discuss a Similar Space
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <div class="lightbox-nav">
+            <button type="button" class="hero-arrow" id="lightboxPrev" aria-label="Previous Project">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+            </button>
+            <button type="button" class="hero-arrow" id="lightboxNext" aria-label="Next Project">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Back To Top -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to Top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
